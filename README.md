@@ -33,11 +33,11 @@ The detection process follows a simple four-step pipeline:
 
 ## Key Features
 
--   ✅ **Real-time Detection**: Instantly analyze URLs and get predictions.
--   ✅ **High Accuracy**: Leverages a powerful Random Forest model for reliable classification.
--   ✅ **User-Friendly Interface**: Simple and clean web UI for easy interaction.
--   ✅ **Comprehensive Feature Analysis**: Extracts over 30 features from URLs for in-depth analysis.
--   ✅ **Lightweight & Fast**: Built with Flask, ensuring a responsive user experience.
+-   **Real-time Detection**: Instantly analyze URLs and get predictions.
+-   **High Accuracy**: Leverages a powerful Random Forest model for reliable classification.
+-   **User-Friendly Interface**: Simple and clean web UI for easy interaction.
+-   **Comprehensive Feature Analysis**: Extracts over 30 features from URLs for in-depth analysis.
+-   **Lightweight & Fast**: Built with Flask, ensuring a responsive user experience.
 
 ## Technology Stack
 
@@ -128,4 +128,5 @@ AUTHOR
 M. SRIHARSHA
 TS-RISE-CEH-2606
 PROJECT 1 : Phishing Website Detection Tool
+
 
